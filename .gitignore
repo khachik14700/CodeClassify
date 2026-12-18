@@ -1,0 +1,6 @@
+/build/
+/data/train/
+/data/test/
+/models/
+__pycache__/
+*.py[cod]
